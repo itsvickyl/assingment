@@ -1,6 +1,6 @@
 # Gushwork Frontend Assignment
 
-A **A responsive webpage** built using **vanilla HTML, CSS, and JavaScript**, based on the provided Figma design.
+**A responsive webpage** built using **vanilla HTML, CSS, and JavaScript**, based on the provided Figma design.
 
 ## 🚀 Features
 
