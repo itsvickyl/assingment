@@ -1,13 +1,55 @@
-# Meera Industries - Landing Page Assignment
+# Gushwork Frontend Assignment
 
-This is a pixel-perfect, responsive landing page built with pure Vanilla HTML, CSS, and JavaScript as part of a frontend assignment.
+A **pixel-perfect responsive webpage** built using **vanilla HTML, CSS, and JavaScript**, based on the provided Figma design.
 
-## Features
-- **Semantic HTML5**
-- **Mobile-first Responsive CSS Design** without frameworks
-- **Interactive JS Elements** (Sticky Header, Carousel, Zoom Preview, FAQ Accordion)
-- **Zero Dependencies**
+## 🚀 Features
 
-## To Run
-1. Open `index.html` in your browser.
-2. Alternatively, run a local server: `python -m http.server 8080`.
+* Responsive layout for desktop, tablet, and mobile
+* Sticky animated header on scroll
+* Interactive image carousel
+* Hover zoom preview on carousel images
+* FAQ accordion
+* Mobile navigation drawer
+* Scroll reveal animations
+* Semantic and accessible HTML structure
+
+## 🛠 Tech Stack
+
+* HTML5
+* CSS3
+* JavaScript (ES6)
+
+## 📂 Project Structure
+
+```bash
+index.html
+styles.css
+script.js
+assets/
+```
+
+## ▶️ Run Locally
+
+```bash
+python -m http.server 8080
+```
+
+Open:
+
+```bash
+http://localhost:8080
+```
+
+## 🌐 Live Demo
+
+https://assingment-swart-rho.vercel.app/
+
+## 📌 Notes
+
+The project focuses on:
+
+* clean architecture
+* performance
+* accessibility
+* smooth UI interactions
+* pixel-perfect Figma implementation
